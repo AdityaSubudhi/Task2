@@ -1,0 +1,318 @@
+->How to define or declare Binary number in Python:
+=====================================
+We can define or declare binary number as follows
+
+0b1010101/0B101010101
+
+
+Ex1:
+===
+import time 
+X1=0b10100 
+X2=0B10100 
+print(X1)
+print()
+print(X2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+->bin():
+=====
+           It is a predefine function in Python.The main objective of bin() function is to convert
+
+                        int to binary 
+                        octal to binary 
+                        hexa to binary
+
+Ex1:
+==
+import time 
+X1=eval(input("Enter the value of X1:"))
+X2=bin(X1)
+print("Integer_Number is:",X1)
+print()
+print("Binary_Number is:",X2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+->How to define or declare octal number in Python:
+===================================
+0-7
+
+0O1234567/0o1234567
+
+Ex1:
+===
+import time 
+Y1=0o1234567 
+Y2=0O541
+print(Y1)
+print()
+print(Y2)
+print()
+time.sleep(2)
+print("End of an application")
+
+oct():
+===
+      It is a predefine function in Python.The main objective of oct() function is to convert
+          
+                  int to oct
+                  bin  to oct
+                  hexa  to oct
+
+Ex1:
+===
+import time 
+Y1=eval(input("Enter the number:"))
+Y2=oct(Y1)
+print("Integer_Number is:",Y1)
+print()
+print("Octal_Number is:",Y2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+->How to define or declare hexa_decimal number:
+==================================
+0-9  
+10 ---A/a 
+11  ---B/b
+12 ----C/c
+13  ---D/d 
+14 ---E/e 
+15 ---F/f
+
+0XA/0xa
+
+Ex1:
+===
+import time 
+X1=0XA 
+X2=0xa 
+print(X1," ",X2)
+print()
+time.sleep(2)
+print("End of an application")
+
+hex():
+====
+         It is a predefine function in Python.The main objective of hex() is to convert 
+
+                   int to hex
+                   bin to hex 
+                   oct to hex
+
+Ex1:
+===
+import time 
+X1=eval(input("Enter the value of X1:"))
+X2=hex(X1)
+print("Integer_Number is:",X1)
+print()
+print("Hexa_Decimal number is:",X2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex2:
+===
+import time 
+X1=eval(input("Enter the value of X1:"))
+res1=bin(X1)
+res2=oct(X1)
+res3=hex(X1)
+print("Integer_Number is:",X1)
+print()
+print("Binary_Number is:",res1)
+print()
+print("Octal_Number is:",res2)
+print()
+print("Hexa_Decimal_number is:",res3)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+CLA in Python:
+==========
+                Python supports CLA which stands for command line argument.CLA or command line argument can be represent as if we are using one or more then one arguments at time 
+of executing Python Program/Python Script then it is said to be CLA/Command Line 
+Argument.To implement CLA in Python we do have a predefine module named as sys module inside the sysmodule we do have a variable named as argv variable.
+
+->argv variable stores the data inside the List data type.
+
+->While working with argv variable file_name is placed at indexing position and  each 
+argument by default string type.
+
+->Indexing and slice operator is applicable 
+
+->We need Typecasting as per the application reqn
+
+->If you want read full name we must use "" not with ''.
+
+
+Ex1:
+===
+import time  
+from sys import * 
+print(argv)
+print()
+print(type(argv))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex2:
+===
+import time  
+from sys import * 
+print(argv)
+print()
+print(type(argv))
+print()
+print("====Indexing====")
+print(argv[0])
+print(argv[1])
+print(argv[2])
+print(argv[3])
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex3:
+===
+import time  
+from sys import * 
+print(argv)
+print()
+print(type(argv))
+print()
+print("====Slice_Operator====")
+print(argv[1:])
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex4:
+===
+import time  
+from sys import * 
+print(argv)
+print()
+print(type(argv))
+print()
+print("==== + ====")
+print(argv[1]+argv[2]+argv[3])
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex5:
+===
+import time  
+from sys import * 
+print(argv)
+print()
+print(type(argv))
+print()
+print("==== + ====")
+print(int(argv[1]+argv[2]+argv[3]))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex6:
+===
+import time  
+from sys import * 
+print(argv)
+print()
+print(type(argv))
+print()
+print("==== + ====")
+print(int(argv[1])+int(argv[2])+int(argv[3]))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex7:
+===
+import time  
+from sys import * 
+print(argv)
+print()
+print(type(argv))
+print()
+S1=0 
+for x1 in argv[1:]:
+    S1=S1+x1 
+print("Sum of any number of argument is:",S1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex8:
+===
+import time  
+from sys import * 
+print(argv)
+print()
+print(type(argv))
+print()
+S1=0 
+for x1 in argv[1:]:
+    x2=int(x1)
+    S1=S1+x2    
+print("Sum of any number of argument is:",S1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex9:
+===
+import time  
+from sys import * 
+print("My_Full Name is:",argv[1])
+print()
+time.sleep(2)
+print("End of an application")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

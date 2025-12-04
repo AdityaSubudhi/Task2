@@ -1,0 +1,384 @@
+->Logical not operator not:
+===================
+True  ---->False 
+False ---->True
+
+
+Ex1:
+===
+import time 
+X1=True 
+X2=not X1 
+print("Before_Operarations:",X1)
+print()
+print("After_Operations:",X2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+->Equality operators:
+==============
+                          Python supports Equality operators.The main objective of equality operators 
+is meant for content comparision and return the boolean values Either True/False.Following are the equality operators in Python.
+
+==
+!=
+
+Ex1:
+===
+import time 
+L1=[1001,1002,1003,1004,1005]
+L2=[1001,1002,1003,1004,1005]
+print("====Using EO====")
+print(L1," ",L2)
+print()
+obj1=L1==L2 
+obj2=L1!=L2 
+print(obj1," ",type(obj1))
+print()
+print(obj2," ",type(obj2))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex2:
+===
+import time 
+L1=[1001,1002,1003,1004,1005]
+L2=[1001,1002,1003,1004]
+print("====Using EO====")
+print(L1," ",L2)
+print()
+obj1=L1==L2 
+obj2=L1!=L2 
+print(obj1," ",type(obj1))
+print()
+print(obj2," ",type(obj2))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+->Comparsion operators:
+==================
+                                        Python supports Comparision operators.The main objective of comparision operator is compare the operands/variable and perform the operations.
+Following are the Comparision operators in Python.
+
+>
+>=
+<
+<=
+
+
+Ex1:
+===
+import time 
+X1=eval(input("Enter the value of X1:"))
+X2=eval(input("Enter the value of X2:"))
+print()
+print("====Using CO====")
+print(X1," ",X2)
+print()
+res1=X1>X2 
+res2=X1>=X2 
+res3=X1<X2 
+res4=X1<=X2 
+print(res1," ",type(res1))
+print()
+print(res2," ",type(res2))
+print()
+print(res3," ",type(res3))
+print()
+print(res4," ",type(res4))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+->Chaining operators:
+==============
+                             Python supports Chaining operators.The main objective of Chaining operators is to perform complex operations as per the application reqn.While working
+with Chaining operators if one of the condition is false then complete result is false.Following is the syntax for Chaining operator
+
+
+a=1000 
+b=900
+c=800 
+d=700
+e=600
+res1=a>b>c>d>e  ----> Syntax for Chaining operator 
+
+
+Ex1:
+===
+import time 
+a=eval(input("Enter the value of a:"))
+b=eval(input("Enter the value of b:"))
+c=eval(input("Enter the value of c:"))
+d=eval(input("Enter the value of d:"))
+e=eval(input("Enter the value of e:"))
+print()
+print("====Using_Chaining_Operator===")
+print(a,b,c,d,e)
+print()
+res1=a>b>c>d>e 
+print(res1," ",type(res1))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex2:
+===
+import time 
+a=eval(input("Enter the value of a:"))
+b=eval(input("Enter the value of b:"))
+c=eval(input("Enter the value of c:"))
+d=eval(input("Enter the value of d:"))
+e=eval(input("Enter the value of e:"))
+print()
+print("====Using_Chaining_Operator===")
+print(a,b,c,d,e)
+print()
+res1=a>b>c<d>e 
+print(res1," ",type(res1))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex3:
+===
+import time 
+a=eval(input("Enter the value of a:"))
+b=eval(input("Enter the value of b:"))
+c=eval(input("Enter the value of c:"))
+d=eval(input("Enter the value of d:"))
+e=eval(input("Enter the value of e:"))
+print()
+print("====Using_Chaining_Operator===")
+print(a,b,c,d,e)
+print()
+res1=a==b==c==d==e 
+print(res1," ",type(res1))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex4:
+===
+import time 
+a=eval(input("Enter the value of a:"))
+b=eval(input("Enter the value of b:"))
+c=eval(input("Enter the value of c:"))
+d=eval(input("Enter the value of d:"))
+e=eval(input("Enter the value of e:"))
+print()
+print("====Using_Chaining_Operator===")
+print(a,b,c,d,e)
+print()
+res1=a!=b!=c!=d!=e 
+print(res1," ",type(res1))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex5:
+===
+import time 
+a=eval(input("Enter the value of a:"))
+b=eval(input("Enter the value of b:"))
+c=eval(input("Enter the value of c:"))
+d=eval(input("Enter the value of d:"))
+
+print()
+print("====Using_Chaining_Operator===")
+print(a,b,c,d)
+print()
+res1=a+b==c*d
+print(res1," ",type(res1))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+->Specail type of operators:
+===================
+                         Python supports STO.Following are the STO in Python.
+
+->An identity operators
+->Membership operators
+
+->An identity operators:
+=================
+                              It is a STO in Python.The main objective of an identity operator is meant
+for address comparision  and return boolean values.Following are the 
+an identity operators in Python.
+
+->is
+->is not 
+
+L1=[1,2,3,4,5] --->id(L1) ---->12345
+L2=[1,2,3,4,5] --->id(L2)  ---->54321
+
+
+Ex1:
+===
+import time 
+L1=[1,2,3,4,5]
+L2=[1,2,3,4,5]
+print("====Python_Objects===")
+print(L1," ",L2)
+print()
+print("====Addresses====")
+print(id(L1)," ",id(L2))
+print()
+print("===Using An_Identity_operator====")
+print(L1 is L2," ",type(L1 is L2))
+print()
+print(L1 is not L2," ",type(L1 is not L2))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex2:
+===
+import time 
+L1=[1,2,3,4,5]
+L2=[1,2,3,4]
+print("====Python_Objects===")
+print(L1," ",L2)
+print()
+print("====Addresses====")
+print(id(L1)," ",id(L2))
+print()
+print("===Using An_Identity_operator====")
+print(L1 is L2," ",type(L1 is L2))
+print()
+print(L1 is not L2," ",type(L1 is not L2))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex3:
+===
+import time 
+L1=1,2,3,4,5
+L2=1,2,3,4,5
+print("====Python_Objects===")
+print(L1," ",L2)
+print()
+print("====Addresses====")
+print(id(L1)," ",id(L2))
+print()
+print("===Using An_Identity_operator====")
+print(L1 is L2," ",type(L1 is L2))
+print()
+print(L1 is not L2," ",type(L1 is not L2))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex4:
+===
+import time 
+L1=(1,2,3,4,5)
+L2=(1,2,3,4,5)
+print("====Python_Objects===")
+print(L1," ",L2)
+print()
+print("====Addresses====")
+print(id(L1)," ",id(L2))
+print()
+print("===Using An_Identity_operator====")
+print(L1 is L2," ",type(L1 is L2))
+print()
+print(L1 is not L2," ",type(L1 is not L2))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex5:
+===
+import time 
+L1=(chr(65),chr(66),chr(67))
+L2=(chr(65),chr(66),chr(67))
+print("====Python_Objects===")
+print(L1," ",L2)
+print()
+print("====Addresses====")
+print(id(L1)," ",id(L2))
+print()
+print("===Using An_Identity_operator====")
+print(L1 is L2," ",type(L1 is L2))
+print()
+print(L1 is not L2," ",type(L1 is not L2))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex6:
+===
+import time 
+L1=('A','B','C')
+L2=('A','B','C')
+print("====Python_Objects===")
+print(L1," ",L2)
+print()
+print("====Addresses====")
+print(id(L1)," ",id(L2))
+print()
+print("===Using An_Identity_operator====")
+print(L1 is L2," ",type(L1 is L2))
+print()
+print(L1 is not L2," ",type(L1 is not L2))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex7:
+===
+import time 
+L1=('A','B','C')
+L2=('A','B','C','D')
+print("====Python_Objects===")
+print(L1," ",L2)
+print()
+print("====Addresses====")
+print(id(L1)," ",id(L2))
+print()
+print("===Using An_Identity_operator====")
+print(L1 is L2," ",type(L1 is L2))
+print()
+print(L1 is not L2," ",type(L1 is not L2))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+
+
+
+
+
+
+
+
+
+
+
+     
+
+
+
+        

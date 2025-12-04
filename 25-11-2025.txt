@@ -1,0 +1,340 @@
+Q1)What is the difference between == and is operator?
+============================================
+
+== is a equality operator meant for content comparision 
+
+is   is a An identity operator meant address comparision
+
+
+Ex1:
+===
+import time 
+L1=[1001,1002,1003,1004,1005]
+L2=[1001,1002,1003,1004,1005]
+print()
+print("====Python_Objects===")
+print(L1," ",L2)
+print()
+print("===Addresses====")
+print(id(L1)," ",id(L2))
+print()
+print("==== == ====")
+print(L1==L2," ",type(L1==L2))
+print()
+print("=== is ====")
+print(L1 is L2," ",type(L1 is L2))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex2:
+===
+import time 
+L1=[1001,1002,1003,1004,1005]
+L2=[1001,1002,1003,1004]
+print()
+print("====Python_Objects===")
+print(L1," ",L2)
+print()
+print("===Addresses====")
+print(id(L1)," ",id(L2))
+print()
+print("==== == ====")
+print(L1==L2," ",type(L1==L2))
+print()
+print("=== is ====")
+print(L1 is L2," ",type(L1 is L2))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+->Membership operators:
+==================
+                                         Python supports Membership operators.The main objective of
+membership operators is search one or more then one characters/group of characters and
+return the boolean values after checking the condition.Following are the membership
+operators in Python.
+
+->in
+->not in
+
+Ex1:
+===
+import time 
+str1=input("Enter the string_object:")  # I will be a application developer after the course
+print(str1)
+print()
+print(type(str1))
+print()
+print("====Using_Membership_Operators===")
+print('I' in str1)
+print()
+print(' ' in str1)
+print()
+print('will' in str1)
+print()
+print('SQL' in str1)
+print()
+print('JavaScript' not in str1)
+print()
+print("Django" not in str1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex2:
+===
+import time 
+List_Years=[2001,2002,2003,2004,2005,2006,2007]
+print(List_Years)
+print()
+print(type(List_Years))
+print()
+print("====Using_Memebership_Operators====")
+print(2001 in List_Years)
+print()
+print(2011 not in List_Years)
+print()
+print(2002 in List_Years)
+print()
+print(2015 in List_Years)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+->Ternary operator:
+=============
+->Uniary operator
+->Binary operator
+->Ternary operator
+
+
+->Uniary operator:
+=============
+                        Uniary operator operator can be represent as if we are using one operator with one variable then it is said to be Uniary operator.
+
+Ex1:
+===
+import time 
+X1=False 
+X2=not X1 
+print("Before_Operations:",X1)
+print()
+print("After_Operations:",X2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+->Binary operator:
+=============
+                           Binary operator can be represent if we are using one operator with two variables/operand then it is said to be Binary operator.
+
+Ex1:
+===
+import time 
+X1=19000 
+X2=29000 
+res1=X1+X2 
+print("The result_set is:",res1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ternary operator in Python:
+==================
+                                      Python supports Ternary operator.It can be represent if we are
+using one or more then one variable with one or more then one condition then it is said to
+be Ternary operartor.Following is the syntax for Ternary operator
+
+a=1000 
+b=900
+max=a if a>b else b ---->Syntax for Ternary operator 
+
+
+Ex1:
+===
+import time 
+a=eval(input("Enter the value of a:"))
+b=eval(input("Enter the value of b:"))
+print()
+print("====Using_Ternary_Operartor===")
+print(a," ",b)
+print()
+max=a if a>b else b 
+min=a if a<b else b
+print("Max_Object is:",max)
+print()
+print("Min_Object is:",min)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex2:
+===
+import time 
+a=eval(input("Enter the value of a:"))
+b=eval(input("Enter the value of b:"))
+c=eval(input("Enrer the value of c:"))
+print()
+print("====Using_Ternary_Operartor===")
+print(a," ",b," ",c)
+print()
+max=a if a>b and a>c else b if b>c else c 
+min=a if a<b and a<c else b if b<c else c 
+print("Max_Object is:",max)
+print()
+print("Min_Object is:",min)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+->Bitwise operators:
+==============
+                         Python supports Bitwise operators.The main objective of Bitwise operator is
+to work on bit level operations(0's/1's).Following are the Bitwise operators in Python.
+
+->Bitwise and operator  ---- & 
+->Bitwise or operator   -----> | 
+->Bitwise exclusive or operator  ----> ^ 
+->Bitwise Complement operator  ---> ~ 
+->Bitwise left_shift operator  ----> << 
+->Bitwise right_shift operator  ---->  >>
+
+
+->Bitwise and operator  ---- & 
+=====================
+True  ----   1
+False  ----  0
+
+=========================
+X1                 X2                     X1 & X2 
+=========================
+1                  0                             0
+0                  1                             0
+1                  1                             1
+0                  0                             0
+==========================
+
+
+->Bitwise or operator   -----> | 
+=====================
+True  ----   1
+False  ----  0
+
+=========================
+X1                 X2                     X1 | X2 
+=========================
+1                  0                             1
+0                  1                             1
+1                  1                             1
+0                  0                             0
+==========================
+
+
+->Bitwise exclusive or operator  ----> ^ :
+==========================
+True  ----   1
+False  ----  0
+
+=========================
+X1                 X2                     X1 ^ X2 
+=========================
+1                  0                             1
+0                  1                             1
+1                  1                             0
+0                  0                             0
+==========================
+
+print(4 & 5)
+print(4 | 5)
+print(4 ^ 5)
+
+4  -----> 1    0    0 
+5  -----> 1    0     1     &  |  ^
+====================
+              1    0     0   ----->   4
+              1    0     1   ------>  5
+              0    0     1     ----->  1
+====================
+
+
+Ex1:
+===
+import time 
+print(4 & 5)
+print()
+print(4 | 5)
+print()
+print(4 ^ 5)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+print(77 & 7)
+
+77 ---->1   0    0    1   1   0  1
+7   ----> 0  0    0    0    1   1  1   &
+=======================
+            0    0   0  0    1   0   1
+========================
+
+
+Ex2:
+===
+import time 
+print(77 & 7)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+print((5&7)|(3&6))
+print((15&27)|(33&66))
+
+->Complement operator ----> ~:
+=======================
+                          If we use Positive number increament by 1 and add - negative symbol to that number
+
+                          if we use Negative number decreament by 1 and remove - negative symbol to that number.
+
+Ex1:
+===
+import time 
+X1=190 
+X2=~X1 
+print("Before_Operartions:",X1)
+print()
+print("After_Operations:",X2)
+
+
+Ex2:
+===
+import time 
+X1=-123
+X2=~X1 
+print("Before_Operartions:",X1)
+print()
+print("After_Operations:",X2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+              
+
+
+
+
+
+
+
+

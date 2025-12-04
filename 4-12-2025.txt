@@ -1,0 +1,161 @@
+Nested if statements:
+==============
+                          Python supports Nested if statement.It is also known as Inner if statement.
+Nested if statement/Inner if statement can be represent if we are defining or declaring a
+if statement inside another if statement then it is said to be Nested if statement/Inner if
+statement.
+
+if(condition): ---->Outer_if_Statement
+     ----
+    if(condition): ---->Inner_if_Statement
+           ----
+
+Ex1:
+===
+import time 
+Fisrt_Name=input("Enter the First_Name:")
+Last_Name=input("Enter the Last_Name:")
+if(Fisrt_Name=="Rahul"):
+    print("My_First_Name is:",Fisrt_Name)
+    if(Last_Name=="Verma"):
+        print("My_last_Name is:",Last_Name)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex2:
+===
+import time 
+Fisrt_Name=input("Enter the First_Name:")
+Last_Name=input("Enter the Last_Name:")
+DOB=input("Enter the Date of Birth:")
+if(Fisrt_Name=="Rahul"):
+    print("My_First_Name is:",Fisrt_Name)
+    if(Last_Name=="Verma"):
+        print("My_last_Name is:",Last_Name)
+        if(DOB=="1/1/2001"):
+            print("Date of birth is:",DOB)
+            print()
+            print("Visa is approved to USA Country ...")
+print()
+time.sleep(2)
+print("End of an application")
+
+->if-else statement:
+==============
+                          if-else is a decision making statement in Python.If 'if' condition is True then
+if block will be executed otherwise else block will be executed.Following is the syntax for 
+if-else statement
+
+if(condition):
+     ----
+else:
+     ----
+
+
+Ex1:
+===
+import time 
+P1=input("Enter the Password:")
+P2=input("Enter the Confirm_Password:")
+if(P1=="abcd_12345" and P2=="abcd_12345"):
+    print(P1," ",P2,": Valid Password")
+else:
+    print(P1," ",P2,": In_valid Password")
+print()
+time.sleep(2)
+print("End of an application")
+
+Ex2:
+===
+import time 
+P1=input("Enter the Password:")
+P2=input("Enter the Confirm_Password:")
+if(P1==P2):
+    print(P1," ",P2,": Valid Password")
+else:
+    print(P1," ",P2,": In_valid Password")
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex3:
+===
+import time 
+Number=eval(input("Enter the Number:"))
+if(Number>=0):
+    print(Number,":Positive Number")
+else:
+    print(Number,": Negative Number")
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex4:
+===
+import time 
+Number=eval(input("Enter the Number:"))
+if(Number%2==0):
+    print(Number,":Even_Number")
+else:
+    print(Number,":Odd_Number")
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex5:
+===
+import time 
+str1=input("Enter the string_object:")
+if(str1==str1[::-1]):
+    print(str1," ",str1[::-1],": Palindrom_Object")
+else:
+    print(str1," ",str1[::-1],":Not a Palindrom_object")
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex6:
+===
+import time 
+str1=input("Enter the String_Object:")
+str2=input("Enter the String_Object:")
+if(str1==str2):
+    print(str1,str2,":String_Objects are Equals")
+else:
+    print(str1,str2,":String Objects are not Equals")
+print()
+time.sleep(2)
+print("End of an application")
+
+Ex7:
+===
+import time 
+obj1=eval(input("Enter the Python_Object:"))
+if(obj1=="A" or obj1=='A'):
+    print(obj1,": It is a character")
+else:
+    print(obj1,": It is a number")
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex8:
+===
+import time 
+print("====Welcome to Quality_Thouhts Video Access====")
+username=input("Enter the Username:")
+P1=input("Enter the Password:")
+if(username=="rahul_12345" and P1=="RA_1234567"):
+    print(username," ",P1,":Recorded_Video will get in your email")
+else:
+    print(username," ",P1,":In_valid Student_Details")
+print()
+time.sleep(2)
+print("End of an application")

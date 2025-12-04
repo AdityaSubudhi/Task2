@@ -1,0 +1,352 @@
+Input and Output statements:
+====================
+                                    Python supports Input and Output statements.The main objective of 
+I/O statements is generate the output in various format.
+
+->input() ----> To read the input_data 
+->print()  ----> Output data
+
+
+Ex1:
+===
+import time 
+Pid=int(input("Enter the Pid:"))
+Pname=input("Enter the Pname:")
+Price=float(input("Enter the Price:"))
+Company=input("Enter the Company:")
+print()
+print("===Product_Information===")
+print(Pid," ",Pname," ",Price," ",Company)
+print()
+time.sleep(2)
+print("End of an application")
+
+sep_attribute:
+=========
+                   It is an attribute which can return inside the print() function.The main objective of sep_attribute is to display the date/time/amount in INR format.
+
+
+Ex1:
+===
+import time 
+X1,X2,X3=2,12,2025 
+print("===Date====")
+print(X1,X2,X3,sep="/")
+print()
+print("===Date====")
+print(X1,X2,X3,sep="-")
+print()
+print("===Time====")
+print(X1,X2,X3,sep=":")
+print()
+print("===Digital_Time===")
+print(X1,X2,X3,sep="::")
+print()
+print("===Amount_in_INR===")
+print(X1,X2,X3,sep=",")
+print()
+time.sleep(2)
+print("End of an application")
+
+
+end_attribute:
+=========
+                   It is a attribute which can be return inside the print() function.The main objective of end_attribute is to display the multiline content into a single line.
+
+Ex1:
+===
+import time 
+for x1 in range(10):
+    print(x1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex2:
+===
+import time 
+for x1 in range(10):
+    print(x1,end="")
+print()
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex3:
+===
+import time 
+for x1 in range(10):
+    print(x1,end=" ")
+print()
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex4:
+===
+import time 
+for x1 in range(10):
+    print(x1,end="  ")
+print()
+print()
+time.sleep(2)
+print("End of an application")
+
+Formatted string:
+============
+                         Python supports Following typed of formatted string which are as follows
+
+->%d/%i  ---->Integer data 
+->%f  ---->floating data 
+->%s  ---->string data 
+->%s  ---->List/Tuple/Set/Dict
+
+Note:
+=====
+            While working with formatted string no need to use , inside the print() function
+otherwise we will get syntax error.
+
+
+Ex1:
+===
+import time 
+Eid=int(input("Enter the Eid:"))
+Ename=input("Enter the Ename:")
+Esal=float(input("Enter the Esal:"))
+Company=input("Enter the Company:")
+Skills=eval(input("Enter the Skill_set:"))
+print()
+print("====Employee_Information=====")
+print("Eid is:%d"%Eid)
+print("Ename is:%s"%Ename)
+print("Esal is:%f"%Esal)
+print("Company is:%s"%Company)
+print("Skills are:%s"%Skills)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex2:
+===
+import time 
+Eid=int(input("Enter the Eid:"))
+Ename=input("Enter the Ename:")
+Esal=float(input("Enter the Esal:"))
+Company=input("Enter the Company:")
+Skills=eval(input("Enter the Skill_set:"))
+print()
+print("====Employee_Information=====")
+print("Eid is:%d",%Eid)
+print("Ename is:%s"%Ename)
+print("Esal is:%f"%Esal)
+print("Company is:%s"%Company)
+print("Skills are:%s"%Skills)
+print()
+time.sleep(2)
+print("End of an application")
+
+My name is Jessica and my salary is 39000.0 working at HCL
+
+
+Ex3:
+===
+import time 
+name=input("Enter the name:")
+salary=float(input("Enter the salary:"))
+print()
+print("My name is:%s and salary is: %f"%(name,salary),"working at HCL")
+print()
+time.sleep(2)
+print("End of an application")
+
+Replacement operator({}):
+=================
+                                       Replacement operator can be define or declare using {} which can
+be return inside the print() function.The main objective of replacement operator is replace the content as per the application reqn.
+
+
+Name of the Language:Python
+Date of release is:16/7/1989
+
+
+Ex1:
+===
+import time 
+name=input("Enter the name of the langn:")
+day=int(input("Enter the day:"))
+month=int(input("Enter the month:"))
+year=int(input("Enter the year:"))
+print()
+print("===Language_Details===")
+print("Name of the language is:",name)
+print()
+print("Date of release is:{}/{}/{}".format(day,month,year))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex2:
+==
+import time 
+name=input("Enter the name of the langn:")
+day=int(input("Enter the day:"))
+month=int(input("Enter the month:"))
+year=int(input("Enter the year:"))
+print()
+print("===Language_Details===")
+print("Name of the language is:",name)
+print()
+print("Date of release is:{0}/{1}/{2}".format(day,month,year))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex3:
+===
+import time 
+name=input("Enter the name of the langn:")
+day=int(input("Enter the day:"))
+month=int(input("Enter the month:"))
+year=int(input("Enter the year:"))
+print()
+print("===Language_Details===")
+print("Name of the language is:",name)
+print()
+print("Date of release in US_foramt is:{1}/{0}/{2}".format(day,month,year))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex4:
+===
+import time 
+name=input("Enter the name of the langn:")
+day=int(input("Enter the day:"))
+month=int(input("Enter the month:"))
+year=int(input("Enter the year:"))
+print()
+print("===Language_Details===")
+print("Name of the language is:",name)
+print()
+print("Date of release in UK_foramt is:{2}/{1}/{0}".format(day,month,year))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex5:
+===
+import time 
+name=input("Enter the name of the langn:")
+day=int(input("Enter the day:"))
+month=int(input("Enter the month:"))
+year=int(input("Enter the year:"))
+print()
+print("===Language_Details===")
+print("Name of the language is:",name)
+print()
+print("Date of release is:{X1}/{X2}/{X3}".format(X1=day,X2=month,X3=year))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex6:
+===
+import time 
+username=input("Enter the username:")
+p1=input("Enter the Password:")
+p2=input("Enter the Confirm_Password:")
+print()
+print("===Login_Details====")
+print(f"Username is:{username}")
+print()
+print(f"Password is:{p1}")
+print()
+print(f"Confirm_Password:{p2}")
+print()
+time.sleep(2)
+print("End of an application")
+
+Control Statements in Python:
+=====================
+                                                  Python supports control statements.The main objective of 
+control statements in write the application logic as per the application reqn.Following are
+the control statements in Python.
+
+->Decision making statements
+->Iterative statements
+->Transfer statement
+
+
+->Decision making statements:
+=====================
+                                                 Python supports Decision making statements.Following are
+the Decision making statement in Python.
+
+->if statement
+->nested if statement
+->if-else statement
+->if-elif-else statement
+
+->if statement:
+==========
+                      if is a decision making statement in Python.If 'if' condition is true then if
+block will executed.Following is the syntax for if statement.
+
+if(condition):
+       ----
+or
+if condition:
+        ----
+
+Ex1:
+===
+import time 
+language=input("Enter the Language:")
+if(language=="Python"):
+    print(language,": Meant for DS/AI/Generative AI/Agentic AI")
+print()
+time.sleep(2)
+print("End of an applicaiton")
+
+
+Ex2:
+===
+import time 
+language=input("Enter the Language:")
+if language=="Python":
+    print(language,": Meant for DS/AI/Generative AI/Agentic AI")
+print()
+time.sleep(2)
+print("End of an applicaiton")
+
+Ex3:
+===
+import time 
+language=input("Enter the Language:")
+if(language=="Python")
+    print(language,": Meant for DS/AI/Generative AI/Agentic AI")
+print()
+time.sleep(2)
+print("End of an applicaiton")
+
+
+Ex4:
+===
+import time 
+Email_Address=input("Enter the Email_Address:")
+if(Email_Address=="abc@gmail.com" or Email_Address=="abc@gmail.in" or Email_Address=="abc@gmail.co.in" or Email_Address=="abc@gmail.net"):
+    print(Email_Address,": It is valid_email_account")
+print()
+time.sleep(2)
+print("End of an application")
+
+

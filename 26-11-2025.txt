@@ -1,0 +1,174 @@
+Bitwise left_shift operator --><<
+======================
+X1=20 
+X2=X1<<2 
+
+
+20  ---->    1    0     1    0   0
+
+                      apply 2 0's in the lift_side
+
+                              0    0   1    0    1   0   0
+ 
+                                          1   0   1   0   0   0   0
+
+
+Ex1:
+===
+import time 
+X1=20 
+X2=X1<<2 
+print("Before_Operation:",X1)
+print()
+print("After_Operations:",X2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Bitwise_right_shift_operator ---->  >>
+==========================
+
+X1=20 
+X2=X1>>2 
+
+20  ---->   1      0      1      0    0 
+
+                          apply 2'0 left_side 
+                         
+                            0     0     1    0  1   0  0
+
+                                      0    0    0   0   1   0   1
+
+
+Ex1:
+===
+import time 
+X1=20 
+X2=X1>>2 
+print("Before_Operation:",X1)
+print()
+print("After_Operations:",X2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+X1=20 
+X2=X1<<3
+
+
+20  ---->   1    0     1    0    0 
+
+                  Apply 3's left_side 
+                   
+                       0     0     0    1      0    1     0   0
+                            
+                                           1    0    1   0    0   0   0   0
+
+
+Ex1:
+===
+import time 
+X1=20 
+X2=X1<<3 
+print("Before_Operation:",X1)
+print()
+print("After_Operations:",X2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+X1=20 
+X2=X1>>3
+
+
+20  ---->   1    0     1    0    0 
+
+                                      Apply 3's left_side 
+
+                                      0     0     0    1      0    1     0   0
+
+                                                 0    0   0   0   0   0   1   0 
+
+
+Ex1:
+===
+import time 
+X1=20 
+X2=X1>>3 
+print("Before_Operation:",X1)
+print()
+print("After_Operations:",X2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+
+Ex2:
+===
+import time 
+X1=40
+X2=X1<<4
+print("Before_Operation:",X1)
+print()
+print("After_Operations:",X2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex3:
+===
+import time 
+X1=40
+X2=X1>>4
+print("Before_Operation:",X1)
+print()
+print("After_Operations:",X2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex4:
+===
+import time 
+X1=40
+X2=X1<<5
+print("Before_Operation:",X1)
+print()
+print("After_Operations:",X2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex5:
+====
+import time 
+X1=40
+X2=X1>>5
+print("Before_Operation:",X1)
+print()
+print("After_Operations:",X2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

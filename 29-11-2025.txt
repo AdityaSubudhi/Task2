@@ -1,0 +1,319 @@
+Comprehension in Python:
+==================
+                                Python supports Comprehension.It can be represent as if we are 
+using one or more then  one expression with one or more then one condition then it 
+is said to be Comprehension.In Python Programming Language comprehension is applicable
+for following data types
+
+->List Comprehension
+->Tuple Comprehension
+->Set Comprehension
+->Dict Comprehension
+
+
+->List Comprehension:
+===============
+
+Ex1:
+===
+import time 
+L1=[x1*x1 for x1 in range(10)]
+print(L1)
+print()
+print(type(L1))
+print()
+for x1 in L1:
+    print(x1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex2:
+===
+import time 
+L1=[x1*x1 for x1 in range(10) if x1%2==1]
+print(L1)
+print()
+print(type(L1))
+print()
+for x1 in L1:
+    print("Odd_Square_Numbers are:",x1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex3:
+===
+import time 
+L1=[x1*x1+1000 for x1 in range(10) if x1%2==0]
+print(L1)
+print()
+print(type(L1))
+print()
+for x1 in L1:
+    print("Even_Square_Numbers are:",x1)
+print()
+time.sleep(2)
+print("End of an application")
+
+->Tuple Comprehension:
+=================
+                              Tuple Comprehension return the Generator Object and class is Generator class.
+
+Ex1:
+===
+import time 
+T1=(y1+25 for y1 in range(5,16))
+print(T1)
+print()
+print(type(T1))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex2:
+===
+import time 
+T1=(y1+25 for y1 in range(5,16))
+print(*T1)
+print()
+print(type(T1))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex3:
+===
+import time 
+T1=(y1+25 for y1 in range(5,16))
+for a1 in T1:
+    print(a1)
+print()
+print(type(T1))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex4:
+===
+import time 
+T1=(y1*y1 for y1 in range(5,16) if y1%2==1)
+for a1 in T1:
+    print(a1)
+print()
+print(type(T1))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Problem_1:
+========
+import time 
+T1=(y1+25 for y1 in range(5,16) if y1%2==1)
+for a1 in T1:
+    print(a1)
+print()
+print(type(T1))
+print()
+time.sleep(2)
+print("End of an application")
+
+
+OUTPUT:
+======
+
+C:\Users\Admin\Desktop>Python test1.py
+30
+32
+34
+36
+38
+40
+
+<class 'generator'>
+
+End of an application
+
+C:\Users\Admin\Desktop>
+
+
+Problem_2:
+=======
+import time 
+T1=(y1+25 for y1 in range(5,16) if y1%2==0)
+for a1 in T1:
+    print(a1)
+print()
+print(type(T1))
+print()
+time.sleep(2)
+print("End of an application")
+
+OUTPUT:
+=====
+C:\Users\Admin\Desktop>Python test1.py
+31
+33
+35
+37
+39
+
+<class 'generator'>
+
+End of an application
+
+C:\Users\Admin\Desktop>
+
+
+Set Comprehension:
+==============
+
+Ex1:
+===
+import time 
+S1={x1-3 for x1 in range(10,21)}
+print(S1)
+print()
+print(type(S1))
+print()
+for x1 in S1:
+    print(x1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex2:
+===
+import time 
+S1={x1*3 for x1 in range(10,21) if x1%2==1}
+print(S1)
+print()
+print(type(S1))
+print()
+for x1 in S1:
+    print(x1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Dict comprehension:
+==============
+
+Ex1:
+===
+import time 
+D1={number:number*number for number in range(10)}
+print(D1)
+print()
+print(type(D1))
+print()
+print("Number","---","Square of Number")
+for a1,a2 in D1.items():
+    print(a1,"----",a2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex2:
+===
+import time 
+D1={number:number*number for number in range(10) if number%2==1}
+print(D1)
+print()
+print(type(D1))
+print()
+print("Number","---","Square of Number")
+for a1,a2 in D1.items():
+    print(a1,"----",a2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex3:
+===
+import time 
+D1={number:number*number for number in range(10) if number%2==0}
+print(D1)
+print()
+print(type(D1))
+print()
+print("Number","---","Square of Number")
+for a1,a2 in D1.items():
+    print(a1,"----",a2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex4:
+===
+import time 
+D1={number:number*number+1500 for number in range(10) if number%2==0}
+print(D1)
+print()
+print(type(D1))
+print()
+print("Number","---","Square of Number")
+for a1,a2 in D1.items():
+    print(a1,"----",a2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex5:
+===
+import time 
+D1={number:number*number+1500 for number in range(10) if number%2==1}
+print(D1)
+print()
+print(type(D1))
+print()
+print("Number","---","Square of Number")
+for a1,a2 in D1.items():
+    print(a1,"----",a2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Interview_Question:
+==============
+Q1)What is List Comprehension?
+
+Q2)What is Dict Comprehension?
+
+Q3)What is the Difference between List and Dict Comprehension?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
