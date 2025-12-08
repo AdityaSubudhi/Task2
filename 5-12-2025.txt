@@ -1,0 +1,322 @@
+if-elif-else:
+=======
+               if-elif-else is a decision making statement.The main objective of if-elif-else statement in check more then one condition.Following are the if-elif-else syntax.
+
+if(condition):
+      ----
+elif(condition):
+         ----
+elif(condition):
+        -----
+else:
+    -----
+
+Ex1:
+==
+import time 
+technology=input("Enter the teechnology:")
+if(technology=="Python"):
+    print(technology,": Meant for General purpose application development")
+elif(technology=="JavaScript"):
+    print(technology,": Meant for Client_Side Validation")
+elif(technology=="SQL"):
+    print(technology,": Meant for Database Operations")
+elif(technology=="Angular"):
+    print(technology,": Meant for ERP application development")
+elif(technology=="React"):
+    print(technology,": Meant for UI Component")
+else:
+    print(technology,":Enter the Proper Technology")
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex2:
+===
+import time 
+a=eval(input("Enter the value of a:"))
+b=eval(input("Enter the value of b:"))
+c=eval(input("Enter the value of c:"))
+if(a>b and a>c):
+    print(a,": Big number")
+elif(b>c):
+    print(b,":Big_Number")
+else:
+    print(c,":Big Number")
+print()
+time.sleep(2)
+print("End of an applicaiton")
+
+
+Ex3:
+===
+import time 
+X1=eval(input("Enter the number form 0-9:"))
+if(X1==0):
+    print(X1,": It is zero")
+elif(X1==1):
+    print(X1,": It is one")
+elif(X1==2):
+    print(X1,":It is two")
+elif(X1==3):
+    print(X1,": It is three")
+elif(X1==4):
+    print(X1,": It is four")
+else:
+    print(X1,": Only allow 0-9 number")
+print()
+time.sleep(2)
+print("End of an application")
+
+
+->Iterative statement:
+===============
+                            Python supports Iterative statements.Following are the Iterative statement in Python which are as follows
+
+->for loop
+->nested for loop
+->while loop
+->nested while loop
+
+
+Note:
+====
+         In Python Programming Language do while loop is not supported 
+
+
+->for loop:
+========
+             Python supports for loop.It is a iterative statement in Python.The main objective of
+for loop is if you want to execute number of statements number of times if our data/information is in sequence or if we know the limit of our data/information then we 
+can go with for loop.Following is the syntax for loop.
+
+for(condition):
+       -----
+
+
+Ex1:
+===
+import time 
+for x1 in range(10):
+    print(x1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex2:
+===
+import time 
+for x1 in range(10):
+    print(x1,end=" ")
+print()
+print()
+time.sleep(2)
+print("End of an application")
+
+Ex3:
+===
+import time 
+for L1 in [2001,2002,2003,2004,2005]:
+    print(L1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex4:
+===
+import time 
+for T1 in (1001,"Mobile_1",23000.0,"Samsung"):
+    print(T1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex5:
+===
+import time 
+for S1 in {'A','B','C','D','E','F','G','H'}:
+    print(S1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex6:
+===
+import time 
+for D1 in {"Pid":1001,"Pname":"Mobile_1","Price":23000,"Company":"Samsung"}.keys():
+    print(D1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex7:
+===
+import time 
+for D1 in {"Pid":1001,"Pname":"Mobile_1","Price":23000,"Company":"Samsung"}.values():
+    print(D1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex8:
+==
+import time 
+for D1,D2 in {"Pid":1001,"Pname":"Mobile_1","Price":23000,"Company":"Samsung"}.items():
+    print(D1,"--",D2)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex9:
+===
+import time 
+for D1 in {"Pid":1001,"Pname":"Mobile_1","Price":23000,"Company":"Samsung"}.items():
+    print(D1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex10:
+====
+import time 
+for str1 in "AI Engineer":
+    print(str1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex11:
+===
+import time 
+L1=[2001,2002,2003,2004,2005,2006,2007]
+for x1 in L1:
+    print(x1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex12:
+====
+import time 
+L1=[2001,2002,2003,2004,2005,2006,2007]
+for x1 in L1:
+    print(L1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex13:
+====
+import time 
+L1=['A','B','C']
+for x1 in L1:
+    print(L1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex14:
+====
+import time 
+L1=[2001,2002,2003,2004,2005,2006]
+for x1 in range(len(L1)):
+    print('Index_Positions are:',x1)
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex15:
+===
+import time 
+L1=[2001,2002,2003,2004,2005,2006]
+for x1 in range(len(L1)):
+    print('List_Objects:',L1[x1])
+print()
+time.sleep(2)
+print("End of an application")
+
+
+Ex16:
+====
+import time 
+L1=[2001,2002,2003,2004,2005,2006]
+for x1 in range(len(L1)):
+    print(x1,"---",L1[x1])
+print()
+time.sleep(2)
+print("End of an application")
+
+
+ABCD 
+
+A --- 0
+B ----1
+C---- 2
+D---- 3
+
+
+Ex17:
+===
+import time 
+str1=input("Enter the String_Object:")
+for x1 in range(len(str1)):
+    print(str1[x1],"---",x1)
+print()
+time.sleep(2)
+print("End of an application")
+
+Ex1:
+===
+import time 
+for x1 in range(1,5):
+    print(x1)
+for y1 in range(1,5):
+    print(y1,end=" ")
+print()
+print()
+time.sleep(2)
+print("End of an application")
+
+1
+2
+3
+4
+1  2   3  4
+
+Ex2:
+===
+import time 
+for x1 in range(1,5):
+    print(x1,end=" ")
+print()
+for y1 in range(1,5):
+    print(y1)
+for z1 in range(1,5):
+    print(z1,end=" ")
+print()
+print()
+time.sleep(2)
+print("End of an application")
+
+
+
+1  2   3  4
+1 
+2
+3
+4
+1  2   3  4
